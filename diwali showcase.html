@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diwali Decorative Items Showcase</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #fff8e7;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, #70e0ff, #5500ff);
+    }
+
+    .navbar-brand img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 2px solid white;
+      box-shadow: 0 0 10px rgba(255, 140, 0, 0.8);
+      object-fit: cover;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .navbar-brand img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px rgba(255, 200, 50, 1);
+    }
+
+    .card-img-top {
+      height: 220px;
+      object-fit: contain;
+      background-color: #fffaf2;
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      transform: scale(1.03);
+    }
+
+    .btn-buy {
+      background: linear-gradient(90deg, #ffb347, #ffcc33);
+      border: none;
+      color: #fff;
+      font-weight: 600;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+
+    .btn-buy:hover {
+      background: linear-gradient(90deg, #ffa41b, #ff8c00);
+      transform: scale(1.05);
+    }
+
+    /* Style for the new auth buttons */
+    .btn-auth {
+      color: white !important;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 1px solid white;
+      margin-left: 8px;
+      font-weight: 500;
+    }
+
+    .btn-auth:hover {
+      background-color: rgba(255, 255, 255, 0.4);
+      color: white !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-light shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand text-dark fw-bold" href="#">
+        <img src="https://img.freepik.com/premium-vector/diwali-diya-concept-vector_1308-117619.jpg?w=996" width="60"
+          height="60" alt="">
+        Diwali Decor
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active text-dark" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-dark" href="#">Shop</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Categories
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Lights</a></li>
+              <li><a class="dropdown-item" href="#">Candles</a></li>
+              <li><a class="dropdown-item" href="#">Rangoli</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search" onsubmit="return false;">
+          <input class="form-control me-2" type="search" id="searchInput" placeholder="Search items..."
+            aria-label="Search">
+          <button class="btn btn-dark fw-semibold" type="button">Search</button>
+        </form>
+
+        <div class="d-flex align-items-center ms-3">
+          <button class="btn btn-sm btn-auth" type="button" data-bs-toggle="modal" data-bs-target="#loginModal">
+            Login
+          </button>
+          <button class="btn btn-sm btn-buy btn-auth" type="button" data-bs-toggle="modal" data-bs-target="#registerModal">
+            Register
+          </button>
+        </div>
+        </div>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4" id="itemContainer">
+
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img
+            src="https://png.pngtree.com/png-clipart/20231109/original/pngtree-traditional-clay-diya-lamps-lit-with-flowers-for-diwali-festival-celebration-png-image_13523686.png"
+            class="card-img-top" alt="Traditional Diyas">
+          <div class="card-body">
+            <h5 class="card-title">Traditional Diyas</h5>
+            <p class="card-text">Handcrafted clay lamps that bring warmth and light to every corner during Diwali.</p>
+            <button class="btn btn-buy mt-2">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img
+            src="https://thvnext.bing.com/th/id/OIP.GDWEJaZdsZZx7f--l2DFJgHaCx?w=317&h=131&c=7&r=0&o=7&cb=12&dpr=1.2&pid=1.7&rm=3"
+            class="card-img-top" alt="Fairy Lights">
+          <div class="card-body">
+            <h5 class="card-title">Fairy Lights</h5>
+            <p class="card-text">Twinkling LED strings perfect for balconies, walls, and festive decorations.</p>
+            <button class="btn btn-buy mt-2">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img
+            src="https://static.vecteezy.com/system/resources/thumbnails/047/829/500/small_2x/diwali-bowl-with-different-colors-on-transparent-background-png.png"
+            class="card-img-top" alt="Rangoli Colors">
+          <div class="card-body">
+            <h5 class="card-title">Rangoli Colors</h5>
+            <p class="card-text">Bright, natural colors to create stunning rangoli patterns that welcome prosperity.</p>
+            <button class="btn btn-buy mt-2">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img
+            src="https://th.bing.com/th/id/R.89e5ebf5482701b565c1f35fbf111223?rik=h35VXv%2bN5mXOIw&riu=http%3a%2f%2fwww.pngmart.com%2ffiles%2f10%2fScented-Candles-PNG-Image.png&ehk=InawKmPJoBFbmHVOoSQ6NaQfhEmUSEJ9tQtVBJdlNVY%3d&risl=&pid=ImgRaw&r=0"
+            class="card-img-top" alt="Scented Candles">
+          <div class="card-body">
+            <h5 class="card-title">Scented Candles</h5>
+            <p class="card-text">Fragrant candles that enhance the festive atmosphere with calm and positivity.</p>
+            <button class="btn btn-buy mt-2">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img
+            src="https://png.pngtree.com/png-vector/20241011/ourmid/pngtree-a-decorative-lantern-with-glowing-candle-inside-casting-warm-light-and-png-image_14000674.png"
+            class="card-img-top" alt="Decorative Lanterns">
+          <div class="card-body">
+            <h5 class="card-title">Decorative Lanterns</h5>
+            <p class="card-text">Elegant lanterns that add a royal glow to your festive home decor.</p>
+            <button class="btn btn-buy mt-2">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 text-center">
+          <img
+            src="https://www.pngitem.com/pimgs/m/132-1323616_transparent-flower-garland-png-indian-flower-garland-png.png"
+            class="card-img-top" alt="Flower Garlands">
+          <div class="card-body">
+            <h5 class="card-title">Flower Garlands</h5>
+            <p class="card-text">Beautiful marigold and rose garlands that add a traditional touch to every doorway.</p>
+            <button class="btn btn-buy mt-2">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="registerModalLabel">🎉 Create Your Diwali Decor Account 🎉</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form action="#" method="post">
+            <div class="mb-3">
+              <label for="regName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="regName" required>
+            </div>
+            <div class="mb-3">
+              <label for="regEmail" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="regEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="regPassword" class="form-label">Password</label>
+              <input type="password" class="form-control" id="regPassword" required>
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="termsCheck" required>
+              <label class="form-check-label" for="termsCheck">I agree to the terms and conditions</label>
+            </div>
+            <button type="submit" class="btn btn-buy w-100">Register Account</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel"> Welcome Back! Login </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form action="#" method="post">
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="loginEmail" required>
+            </div>
+            <div class="mb-3">
+              <label for="loginPassword" class="form-label">Password</label>
+              <input type="password" class="form-control" id="loginPassword" required>
+            </div>
+            <button type="submit" class="btn btn-buy w-100">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
